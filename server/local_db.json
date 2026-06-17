@@ -1,0 +1,179 @@
+{
+  "users": [
+    {
+      "_id": "aie4dkrmpvajbv5",
+      "createdAt": "2026-06-01T14:15:17.969Z",
+      "name": "Admin User",
+      "email": "admin@shop.com",
+      "password": "$2a$10$NyXCvrW5F6mjIsraQ/On1OifPtxBYJQ4Ikb1Dqa0Y0i0013XwZnNK",
+      "isAdmin": true
+    },
+    {
+      "_id": "pp0q2xkmpvajbv9",
+      "createdAt": "2026-06-01T14:15:17.973Z",
+      "name": "Jane Doe",
+      "email": "user@shop.com",
+      "password": "$2a$10$NyXCvrW5F6mjIsraQ/On1O0J5PNLgTninnpNUXEPREDHNJmpuAiZS",
+      "isAdmin": false
+    }
+  ],
+  "products": [
+    {
+      "_id": "onlavsjmpvajbvc",
+      "createdAt": "2026-06-01T14:15:17.976Z",
+      "name": "AeroSound Pro Headphones",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=60",
+      "description": "Immersive noise-cancelling wireless headphones with 40-hour battery life, spatial audio, and ultra-comfortable memory foam earcups.",
+      "category": "Electronics",
+      "price": 299.99,
+      "countInStock": 15,
+      "rating": 4.8,
+      "numReviews": 24
+    },
+    {
+      "_id": "uxpmp21mpvajbve",
+      "createdAt": "2026-06-01T14:15:17.978Z",
+      "name": "Chronos Smart Watch Edition",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&auto=format&fit=crop&q=60",
+      "description": "Sleek smart wearable featuring dynamic health tracking, always-on AMOLED display, built-in GPS, and premium titanium alloy chassis.",
+      "category": "Wearables",
+      "price": 199.99,
+      "countInStock": 8,
+      "rating": 4.6,
+      "numReviews": 18
+    },
+    {
+      "_id": "crt25dvmpvajbvf",
+      "createdAt": "2026-06-01T14:15:17.979Z",
+      "name": "Lumina Ergonomic Keypad",
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800&auto=format&fit=crop&q=60",
+      "description": "Custom mechanical keyboard with quiet linear switches, wireless dual-mode connectivity, and dynamic per-key RGB backlighting.",
+      "category": "Accessories",
+      "price": 129.99,
+      "countInStock": 20,
+      "rating": 4.7,
+      "numReviews": 32
+    },
+    {
+      "_id": "9h9weigmpvajbvh",
+      "createdAt": "2026-06-01T14:15:17.981Z",
+      "name": "Apex Wireless Charging Desk Mat",
+      "image": "https://images.unsplash.com/photo-1616410011236-7a42121da981?w=800&auto=format&fit=crop&q=60",
+      "description": "Premium vegan leather desk pad with an integrated 15W wireless charger for your smartphone and wireless earbuds.",
+      "category": "Accessories",
+      "price": 59.99,
+      "countInStock": 25,
+      "rating": 4.5,
+      "numReviews": 14
+    },
+    {
+      "_id": "6rxizs0mpvajbvi",
+      "createdAt": "2026-06-01T14:15:17.982Z",
+      "name": "Spectra Smart Ambient Light",
+      "image": "https://images.unsplash.com/photo-1565814636199-ae8133055c1c?w=800&auto=format&fit=crop&q=60",
+      "description": "Modern dynamic lightbar with voice control integration, 16 million colors, and sync-to-sound audio reactive modes.",
+      "category": "Home Goods",
+      "price": 79.99,
+      "countInStock": 12,
+      "rating": 4.4,
+      "numReviews": 10
+    },
+    {
+      "_id": "3g5zkxtmpvajbvj",
+      "createdAt": "2026-06-01T14:15:17.983Z",
+      "name": "Nomad Carbon Fiber Water Bottle",
+      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&auto=format&fit=crop&q=60",
+      "description": "Ultra-lightweight insulated water bottle engineered with aerospace carbon fiber. Keeps beverages cold for 36 hours.",
+      "category": "Lifestyle",
+      "price": 49.99,
+      "countInStock": 0,
+      "rating": 4.3,
+      "numReviews": 8
+    },
+    {
+      "_id": "7qd0pnumpvajbvl",
+      "createdAt": "2026-06-01T14:15:17.985Z",
+      "name": "Iris 4K Ultra-Wide Webcam",
+      "image": "https://images.unsplash.com/photo-1600541519468-4a74a6a48580?w=800&auto=format&fit=crop&q=60",
+      "description": "Professional streaming camera with 4K resolution, dual stereo microphones, low-light correction, and privacy shutter.",
+      "category": "Electronics",
+      "price": 149.99,
+      "countInStock": 7,
+      "rating": 4.7,
+      "numReviews": 15
+    },
+    {
+      "_id": "8sjnpu3mpvajbvm",
+      "createdAt": "2026-06-01T14:15:17.986Z",
+      "name": "Vortex Portable SSD 2TB",
+      "image": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=800&auto=format&fit=crop&q=60",
+      "description": "Pocket-sized external solid state drive with blazing fast read speeds up to 2000MB/s and rugged water/dust resistant shield.",
+      "category": "Electronics",
+      "price": 179.99,
+      "countInStock": 18,
+      "rating": 4.9,
+      "numReviews": 29
+    },
+    {
+      "_id": "certitzmpvajbvn",
+      "createdAt": "2026-06-01T14:15:17.987Z",
+      "name": "Zenith Active Earbuds",
+      "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800&auto=format&fit=crop&q=60",
+      "description": "Ultra-compact wireless earbuds with hybrid active noise cancellation, IPX7 water resistance, and 30-hour playback.",
+      "category": "Electronics",
+      "price": 159.99,
+      "countInStock": 12,
+      "rating": 4.7,
+      "numReviews": 19
+    },
+    {
+      "_id": "end0gyampvajbvp",
+      "createdAt": "2026-06-01T14:15:17.989Z",
+      "name": "Aura Glass Smart Humidifier",
+      "image": "https://images.unsplash.com/photo-1602928321679-560bb453f190?w=800&auto=format&fit=crop&q=60",
+      "description": "Elegant hand-blown glass ultrasonic humidifier featuring warm ambient lighting, whisper-quiet operation, and essential oil diffuser.",
+      "category": "Home Goods",
+      "price": 89.99,
+      "countInStock": 10,
+      "rating": 4.6,
+      "numReviews": 11
+    },
+    {
+      "_id": "iakqlk1mpvajbvq",
+      "createdAt": "2026-06-01T14:15:17.990Z",
+      "name": "Horizon Leather Travel Backpack",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&auto=format&fit=crop&q=60",
+      "description": "Sleek, weatherproof full-grain leather backpack featuring dedicated 16-inch laptop compartment, hidden passport pocket, and luggage strap.",
+      "category": "Lifestyle",
+      "price": 249.99,
+      "countInStock": 6,
+      "rating": 4.8,
+      "numReviews": 22
+    },
+    {
+      "_id": "u42ngutmpvajbvr",
+      "createdAt": "2026-06-01T14:15:17.991Z",
+      "name": "Vapor RGB Gaming Mouse",
+      "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=800&auto=format&fit=crop&q=60",
+      "description": "Ultra-lightweight honeycomb gaming mouse with 26K DPI optical sensor, frictionless PTFE feet, and lag-free wireless connection.",
+      "category": "Accessories",
+      "price": 74.99,
+      "countInStock": 15,
+      "rating": 4.5,
+      "numReviews": 8
+    },
+    {
+      "_id": "3zzepyvmpvajbvs",
+      "createdAt": "2026-06-01T14:15:17.992Z",
+      "name": "Solas Minimalist Desk Lamp",
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&auto=format&fit=crop&q=60",
+      "description": "Architect-style brass desk lamp with step-less touch dimming, adjustable color temperature, and integrated USB-C fast charging port.",
+      "category": "Home Goods",
+      "price": 119.99,
+      "countInStock": 14,
+      "rating": 4.7,
+      "numReviews": 13
+    }
+  ],
+  "orders": []
+}
