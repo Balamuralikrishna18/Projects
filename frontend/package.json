@@ -1,0 +1,1 @@
+{"name":"frontend","private":true,"scripts":{"dev":"vite"},"dependencies":{"vite":"^8.0.16"}}

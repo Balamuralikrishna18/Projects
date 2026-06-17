@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProManage - Project Management</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon"><i class="fa-solid fa-layer-group"></i></div>
+                <span class="brand-name">ProManage</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-folder-open"></i>
+                    <span>Projects</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>My Tasks</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-users"></i>
+                    <span>Team</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-regular fa-message"></i>
+                    <span>Messages</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+            <div class="sidebar-bottom">
+                <div class="pro-upgrade">
+                    <i class="fa-solid fa-rocket"></i>
+                    <p>Upgrade to Pro for more features</p>
+                    <button class="btn-upgrade">Upgrade</button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-header">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search projects, tasks, or users...">
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="badge">3</span>
+                    </button>
+                    <div class="user-profile">
+                        <img src="/avatar.png" alt="User Avatar" class="avatar">
+                        <div class="user-info">
+                            <span class="user-name">Alex Johnson</span>
+                            <span class="user-role">Product Manager</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard">
+                <div class="welcome-section">
+                    <h1>Good Morning, Alex! ☀️</h1>
+                    <p>Here's what's happening with your projects today.</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon purple"><i class="fa-solid fa-chart-line"></i></div>
+                        <div class="stat-details">
+                            <h3>12</h3>
+                            <p>Active Projects</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon blue"><i class="fa-solid fa-list-check"></i></div>
+                        <div class="stat-details">
+                            <h3>48</h3>
+                            <p>Tasks Completed</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon orange"><i class="fa-solid fa-users"></i></div>
+                        <div class="stat-details">
+                            <h3>24</h3>
+                            <p>Team Members</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon green"><i class="fa-solid fa-clock"></i></div>
+                        <div class="stat-details">
+                            <h3>140h</h3>
+                            <p>Time Logged</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="task-section">
+                    <div class="section-header">
+                        <h2>Recent Tasks</h2>
+                        <button class="btn-primary"><i class="fa-solid fa-plus"></i> New Task</button>
+                    </div>
+                    <div class="task-board">
+                        <div class="task-column">
+                            <div class="column-header">
+                                <h3>To Do <span class="count">3</span></h3>
+                            </div>
+                            <div class="task-list" id="todo-list">
+                                <!-- Tasks rendered by JS -->
+                            </div>
+                        </div>
+                        <div class="task-column">
+                            <div class="column-header">
+                                <h3>In Progress <span class="count">2</span></h3>
+                            </div>
+                            <div class="task-list" id="in-progress-list">
+                                <!-- Tasks rendered by JS -->
+                            </div>
+                        </div>
+                        <div class="task-column">
+                            <div class="column-header">
+                                <h3>Review <span class="count">1</span></h3>
+                            </div>
+                            <div class="task-list" id="review-list">
+                                <!-- Tasks rendered by JS -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
